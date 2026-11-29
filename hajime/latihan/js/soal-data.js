@@ -727,7 +727,7 @@ const SOAL_DATA = [
             pairs: [
               { kana: "ヌ", options: ["NU","MO","RI"], answer: "NU" },
               { kana: "ラ", options: ["RA","NE","HO"], answer: "RA" },
-              { kana: "ヘ", options: ["KA","KE","KO"], answer: "HE" }
+              { kana: "ヘ", options: ["KA","HE","KO"], answer: "HE" }
             ],
             points: 15
           },
@@ -764,13 +764,13 @@ const SOAL_DATA = [
           { type: "multiple_choice", prompt: "Huruf 「ン」 dibaca...", options: ["TSU","SHI","SO","N"], answer: "N", points: 10 },
           { type: "multiple_choice", prompt: "Huruf 「ヤ」 dibaca...", options: ["YA","KA","YU","YO"], answer: "YA", points: 10 },
           { type: "multiple_choice", prompt: "Huruf 「ヲ」 dibaca...", options: ["HE","FU","WO","RE"], answer: "WO", points: 10 },
-          { type: "multiple_choice", prompt: "Huruf 「カ」 dibaca...", options: ["SA","SHI","SE","SO"], answer: "KA", points: 10 },
+          { type: "multiple_choice", prompt: "Huruf 「カ」 dibaca...", options: ["KA","SHI","SE","SO"], answer: "KA", points: 10 },
           { type: "multiple_choice", prompt: "Huruf 「グ」 dibaca...", options: ["RE","FU","KU","GU"], answer: "GU", points: 10 },
           {
             type: "matching",
             prompt: "Cocokkan katakana campuran dengan bacaan romajinya.",
             pairs: [
-              { kana: "ユ", options: ["SHI","SU","SA"], answer: "YU" },
+              { kana: "ユ", options: ["SHI","YU","SA"], answer: "YU" },
               { kana: "シ", options: ["N","TSU","SHI"], answer: "SHI" },
               { kana: "ソ", options: ["SHI","N","SO"], answer: "SO" }
             ],
@@ -781,7 +781,7 @@ const SOAL_DATA = [
             prompt: "Cocokkan katakana campuran dengan bacaan romajinya.",
             pairs: [
               { kana: "ヨ", options: ["RO","YO","WO"], answer: "YO" },
-              { kana: "ワ", options: ["TA","TO","CHI"], answer: "WA" },
+              { kana: "ワ", options: ["TA","WA","CHI"], answer: "WA" },
               { kana: "レ", options: ["RE","FU","HE"], answer: "RE" }
             ],
             points: 15
@@ -887,8 +887,8 @@ const SOAL_DATA = [
         questions: [
           { type: "multiple_choice", prompt: "Huruf 「あ」 dibaca...", options: ["A","I","E","O"], answer: "A", points: 2.5 },
           { type: "multiple_choice", prompt: "Huruf 「つ」 dibaca...", options: ["TA","CHI","TSU","TO"], answer: "TSU", points: 2.5 },
-          { type: "multiple_choice", prompt: "Huruf 「こ」 dibaca...", options: ["KA","Ko","KU","KE"], answer: "KO", points: 2.5 },
-          { type: "multiple_choice", prompt: "Huruf 「ち」 dibaca...", options: ["SA","cHI","SE","SO"], answer: "CHI", points: 2.5 },
+          { type: "multiple_choice", prompt: "Huruf 「こ」 dibaca...", options: ["KA","KO","KU","KE"], answer: "KO", points: 2.5 },
+          { type: "multiple_choice", prompt: "Huruf 「ち」 dibaca...", options: ["SA","CHI","SE","SO"], answer: "CHI", points: 2.5 },
           { type: "multiple_choice", prompt: "Huruf 「ん」 dibaca...", options: ["O","N","WO","MA"], answer: "N", points: 2.5 },
           { type: "multiple_choice", prompt: "Huruf 「ワ」 dibaca...", options: ["HE","RE","FA","WA"], answer: "WA", points: 2.5 },
           { type: "multiple_choice", prompt: "Huruf 「か」 dibaca...", options: ["KA","KI","KE","KO"], answer: "KA", points: 2.5 },
